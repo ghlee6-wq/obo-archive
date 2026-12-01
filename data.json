@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T14:22:31+00:00",
+  "updated_at": "2026-12-01T20:19:54+00:00",
   "sync_status": "ok",
   "source_name": "The Guardian corrections RSS + 국내 언론사 정정보도 수집",
   "feed_url": "https://www.theguardian.com/theguardian/series/corrections-and-clarifications/rss",
@@ -1841,6 +1841,70 @@
     }
   ],
   "feed_items": [
+    {
+      "id": "kr-feed-fae836ef717ed901e491",
+      "title": "[바로잡습니다] 11월 19일 자 B6면 ‘1光日 간 보이저, 태양계 비밀 열고 인류 대사 되다’ 기사 중 외",
+      "titleOriginal": "[바로잡습니다] 11월 19일 자 B6면 ‘1光日 간 보이저, 태양계 비밀 열고 인류 대사 되다’ 기사 중 외",
+      "before": "아직 최초 보도를 대조하지 않았습니다.",
+      "after": "정정·해명 공지인지 원문에서 직접 확인해야 합니다.",
+      "summary": "국내 기사 제목에서 정정 공지로 보이는 항목을 자동 발견했습니다. 사실오류 여부, 정정 유형, 원보도 연결은 검토 전입니다.",
+      "category": "기타",
+      "country": "대한민국",
+      "publisher": "Chosunbiz",
+      "type": "정정 공지 후보 · 미검토",
+      "date": "2026-12-01",
+      "originalDate": "확인 전",
+      "icon": "📰",
+      "tone": "#eff4ea",
+      "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORHprTjVaYzJXVFA0akpUbWs0dTd0ZElraXRMajhpVC1nQnpJNzFDVmNzX3d1b3NiUm5ZNlZtR1RqNjQzZUZvYTVrSWZMSWMwMUVMU3p4X1Zzc2NhOG9Wa1UyTFRxN2twVXpQWThXQUQ3RWFZR3JqOG1YZkx1N1hLRU4zQXZuSHFmWEJ2TdIBoAFBVV95cUxPYTdJUjRyUWlsNkNnZG1fS1l5cndTUWVlUWt6bzlYQjVGMk4tMC1EZjJzNzgyT19jVm8yMmJzcE5nYW52WFZDMHdNdGFjeUhhRGh3NmdXd0lwOHhjdVFkc2cwMlZudTRlRU1wZVphSEVhQmZmM3JkWDBnb3ZoWUJhdUhJMVZsdjctZ3d0WjBOeXJUVE9tT0VadmJoRy10emtf?oc=5",
+      "sourceLabel": "뉴스 검색 경유",
+      "originalUrl": null,
+      "confirmed": "자동 발견 · 원문 검토 전",
+      "reviewStatus": "unreviewed",
+      "discoverySource": "Google 뉴스 검색 RSS",
+      "events": [
+        {
+          "date": "2026-12-01",
+          "title": "정정 보도로 보이는 제목 발견",
+          "desc": "자동 수집된 링크입니다. 정정 사실과 최초 기사를 검증하기 전입니다.",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORHprTjVaYzJXVFA0akpUbWs0dTd0ZElraXRMajhpVC1nQnpJNzFDVmNzX3d1b3NiUm5ZNlZtR1RqNjQzZUZvYTVrSWZMSWMwMUVMU3p4X1Zzc2NhOG9Wa1UyTFRxN2twVXpQWThXQUQ3RWFZR3JqOG1YZkx1N1hLRU4zQXZuSHFmWEJ2TdIBoAFBVV95cUxPYTdJUjRyUWlsNkNnZG1fS1l5cndTUWVlUWt6bzlYQjVGMk4tMC1EZjJzNzgyT19jVm8yMmJzcE5nYW52WFZDMHdNdGFjeUhhRGh3NmdXd0lwOHhjdVFkc2cwMlZudTRlRU1wZVphSEVhQmZmM3JkWDBnb3ZoWUJhdUhJMVZsdjctZ3d0WjBOeXJUVE9tT0VadmJoRy10emtf?oc=5",
+          "label": "원문으로 이동"
+        }
+      ],
+      "firstSeenAt": "2026-12-01T20:19:54+00:00"
+    },
+    {
+      "id": "kr-feed-c3896d019e98f977c5cb",
+      "title": "[바로잡습니다] 11월 19일 자 B6면 ‘1光日 간 보이저, 태양계 비밀 열고 인류 대사 되다’ 기사 중 외",
+      "titleOriginal": "[바로잡습니다] 11월 19일 자 B6면 ‘1光日 간 보이저, 태양계 비밀 열고 인류 대사 되다’ 기사 중 외",
+      "before": "아직 최초 보도를 대조하지 않았습니다.",
+      "after": "정정·해명 공지인지 원문에서 직접 확인해야 합니다.",
+      "summary": "국내 기사 제목에서 정정 공지로 보이는 항목을 자동 발견했습니다. 사실오류 여부, 정정 유형, 원보도 연결은 검토 전입니다.",
+      "category": "기타",
+      "country": "대한민국",
+      "publisher": "조선일보",
+      "type": "정정 공지 후보 · 미검토",
+      "date": "2026-12-01",
+      "originalDate": "확인 전",
+      "icon": "📰",
+      "tone": "#eff4ea",
+      "source": "https://www.chosun.com/economy/science/2026/12/02/3BZEJJH6MRHPNIWZMNYMFYHKGE/",
+      "sourceLabel": "언론사 원문",
+      "originalUrl": null,
+      "confirmed": "자동 발견 · 원문 검토 전",
+      "reviewStatus": "unreviewed",
+      "discoverySource": "국내 언론사 RSS",
+      "events": [
+        {
+          "date": "2026-12-01",
+          "title": "정정 보도로 보이는 제목 발견",
+          "desc": "자동 수집된 링크입니다. 정정 사실과 최초 기사를 검증하기 전입니다.",
+          "url": "https://www.chosun.com/economy/science/2026/12/02/3BZEJJH6MRHPNIWZMNYMFYHKGE/",
+          "label": "원문으로 이동"
+        }
+      ],
+      "firstSeenAt": "2026-12-01T20:19:54+00:00"
+    },
     {
       "id": "kr-feed-2f6ee24786e6b42d42c5",
       "title": "[정정보도] 공주대 ‘소멸 통합’ 반대 추진노력 중대위기 관련",
@@ -6468,17 +6532,21 @@
     }
   ],
   "korean_sync": {
-    "added_to_archive": 1,
+    "added_to_archive": 2,
     "last_added_ids": [
-      "kr-feed-2f6ee24786e6b42d42c5"
+      "kr-feed-fae836ef717ed901e491",
+      "kr-feed-c3896d019e98f977c5cb"
     ],
-    "last_new_at": "2026-12-01T14:22:31+00:00",
-    "checked_at": "2026-12-01T14:22:31+00:00",
+    "last_new_at": "2026-12-01T20:19:54+00:00",
+    "checked_at": "2026-12-01T20:19:54+00:00",
     "feeds_checked": 24,
-    "feeds_reachable": 24,
-    "discovered_new": 32,
-    "total_korean_unreviewed": 106,
-    "errors": []
+    "feeds_reachable": 22,
+    "discovered_new": 45,
+    "total_korean_unreviewed": 108,
+    "errors": [
+      "동아일보: RemoteDisconnected: Remote end closed connection without response",
+      "한국경제: HTTPError: HTTP Error 403: Forbidden"
+    ]
   },
   "korean_backfill_completed_at": "2026-11-02T00:18:27+00:00",
   "korean_2026_monthly_backfill": "2026-11-02T00:23:38+00:00"
