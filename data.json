@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T08:19:02+00:00",
+  "updated_at": "2026-12-08T02:04:12+00:00",
   "sync_status": "ok",
   "source_name": "The Guardian corrections RSS + 국내 언론사 정정보도 수집",
   "feed_url": "https://www.theguardian.com/theguardian/series/corrections-and-clarifications/rss",
@@ -1842,6 +1842,70 @@
   ],
   "feed_items": [
     {
+      "id": "kr-feed-5ddc01f09dd58d3d9b30",
+      "title": "[바로잡습니다] '명진건설'은 김택세 진주시체육회장과 무관",
+      "titleOriginal": "[바로잡습니다] '명진건설'은 김택세 진주시체육회장과 무관",
+      "before": "아직 최초 보도를 대조하지 않았습니다.",
+      "after": "정정·해명 공지인지 원문에서 직접 확인해야 합니다.",
+      "summary": "국내 기사 제목에서 정정 공지로 보이는 항목을 자동 발견했습니다. 사실오류 여부, 정정 유형, 원보도 연결은 검토 전입니다.",
+      "category": "기타",
+      "country": "대한민국",
+      "publisher": "경남미디어",
+      "type": "정정 공지 후보 · 미검토",
+      "date": "2026-12-08",
+      "originalDate": "확인 전",
+      "icon": "📰",
+      "tone": "#eff4ea",
+      "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kd3JoeWdzemFTR1B2N0w0NEUxdVVNT3BnblplZjNSWGpjalNyc2IxcEZsY3JMOFRFZW56cHBUWFhrNXVlbkF6MFhPMG9vTEZXRnFzTi04aXZ2WEJZZER6WElBMUs2Y2xJU0V3?oc=5",
+      "sourceLabel": "뉴스 검색 경유",
+      "originalUrl": null,
+      "confirmed": "자동 발견 · 원문 검토 전",
+      "reviewStatus": "unreviewed",
+      "discoverySource": "Google 뉴스 검색 RSS",
+      "events": [
+        {
+          "date": "2026-12-08",
+          "title": "정정 보도로 보이는 제목 발견",
+          "desc": "자동 수집된 링크입니다. 정정 사실과 최초 기사를 검증하기 전입니다.",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kd3JoeWdzemFTR1B2N0w0NEUxdVVNT3BnblplZjNSWGpjalNyc2IxcEZsY3JMOFRFZW56cHBUWFhrNXVlbkF6MFhPMG9vTEZXRnFzTi04aXZ2WEJZZER6WElBMUs2Y2xJU0V3?oc=5",
+          "label": "원문으로 이동"
+        }
+      ],
+      "firstSeenAt": "2026-12-08T02:04:12+00:00"
+    },
+    {
+      "id": "kr-feed-b495f2a3fceb6abb4928",
+      "title": "[바로잡습니다] 11월 21일 자 A8면 ‘AI 안전’ 강조한 아모데이 “시속 200마일 가능해도 90마일로 달리겠다” 기사 중 외",
+      "titleOriginal": "[바로잡습니다] 11월 21일 자 A8면 ‘AI 안전’ 강조한 아모데이 “시속 200마일 가능해도 90마일로 달리겠다” 기사 중 외",
+      "before": "아직 최초 보도를 대조하지 않았습니다.",
+      "after": "정정·해명 공지인지 원문에서 직접 확인해야 합니다.",
+      "summary": "국내 기사 제목에서 정정 공지로 보이는 항목을 자동 발견했습니다. 사실오류 여부, 정정 유형, 원보도 연결은 검토 전입니다.",
+      "category": "기타",
+      "country": "대한민국",
+      "publisher": "조선일보",
+      "type": "정정 공지 후보 · 미검토",
+      "date": "2026-12-07",
+      "originalDate": "확인 전",
+      "icon": "📰",
+      "tone": "#eff4ea",
+      "source": "https://www.chosun.com/economy/tech_it/2026/12/08/FJIQFA6OGVDFVLZGDZXT7AFWBE/",
+      "sourceLabel": "언론사 원문",
+      "originalUrl": null,
+      "confirmed": "자동 발견 · 원문 검토 전",
+      "reviewStatus": "unreviewed",
+      "discoverySource": "국내 언론사 RSS",
+      "events": [
+        {
+          "date": "2026-12-07",
+          "title": "정정 보도로 보이는 제목 발견",
+          "desc": "자동 수집된 링크입니다. 정정 사실과 최초 기사를 검증하기 전입니다.",
+          "url": "https://www.chosun.com/economy/tech_it/2026/12/08/FJIQFA6OGVDFVLZGDZXT7AFWBE/",
+          "label": "원문으로 이동"
+        }
+      ],
+      "firstSeenAt": "2026-12-08T02:04:12+00:00"
+    },
+    {
       "id": "kr-feed-d99db7d1f3489f852f65",
       "title": "[정정보도] 그래프 오류 확인에 따른 정정 관련",
       "titleOriginal": "[정정보도] 그래프 오류 확인에 따른 정정 관련",
@@ -2544,6 +2608,38 @@
         }
       ],
       "firstSeenAt": "2026-11-18T13:29:03+00:00"
+    },
+    {
+      "id": "kr-feed-813115e3d317e69641e1",
+      "title": "[정정보도] “고준위委, ‘고준위 방폐장’ 유치 지역에 2.5조원 이상 지원”",
+      "titleOriginal": "[정정보도] “고준위委, ‘고준위 방폐장’ 유치 지역에 2.5조원 이상 지원”",
+      "before": "아직 최초 보도를 대조하지 않았습니다.",
+      "after": "정정·해명 공지인지 원문에서 직접 확인해야 합니다.",
+      "summary": "국내 기사 제목에서 정정 공지로 보이는 항목을 자동 발견했습니다. 사실오류 여부, 정정 유형, 원보도 연결은 검토 전입니다.",
+      "category": "기타",
+      "country": "대한민국",
+      "publisher": "데일리한국",
+      "type": "정정 공지 후보 · 미검토",
+      "date": "2026-11-05",
+      "originalDate": "확인 전",
+      "icon": "📰",
+      "tone": "#eff4ea",
+      "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2cVR6aTUxNDhkUngxcy1KOUZmMjdHaGtEbnZ3ZzktX3BBdGgyZlNaY0NYY2c3MUpYTVFuTkppWTF2M2FZeTF2eFIzQW90bGRwQ0QtQ1VQV3pmSVBGaWkxU2Flc2lTalF6VkZqMkdYNNIBc0FVX3lxTE9wVm9jUmpmSno5SjJCTlJ5dVhPa29TeXg2OVYySmI1czFXMWtCamNpNERta0ZJemFRR2w2N2pkTEYyeHJHd2FYTm91cndheFFyVVJEY2QxX2gxSnphWUVzdzRIQmN5a2lJWG0xeWQ3TUFJRVk?oc=5",
+      "sourceLabel": "뉴스 검색 경유",
+      "originalUrl": null,
+      "confirmed": "자동 발견 · 원문 검토 전",
+      "reviewStatus": "unreviewed",
+      "discoverySource": "Google 뉴스 검색 RSS",
+      "events": [
+        {
+          "date": "2026-11-05",
+          "title": "정정 보도로 보이는 제목 발견",
+          "desc": "자동 수집된 링크입니다. 정정 사실과 최초 기사를 검증하기 전입니다.",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2cVR6aTUxNDhkUngxcy1KOUZmMjdHaGtEbnZ3ZzktX3BBdGgyZlNaY0NYY2c3MUpYTVFuTkppWTF2M2FZeTF2eFIzQW90bGRwQ0QtQ1VQV3pmSVBGaWkxU2Flc2lTalF6VkZqMkdYNNIBc0FVX3lxTE9wVm9jUmpmSno5SjJCTlJ5dVhPa29TeXg2OVYySmI1czFXMWtCamNpNERta0ZJemFRR2w2N2pkTEYyeHJHd2FYTm91cndheFFyVVJEY2QxX2gxSnphWUVzdzRIQmN5a2lJWG0xeWQ3TUFJRVk?oc=5",
+          "label": "원문으로 이동"
+        }
+      ],
+      "firstSeenAt": "2026-12-08T02:04:12+00:00"
     },
     {
       "id": "kr-feed-72776f3e48c46bb215c6",
@@ -4828,6 +4924,38 @@
       ]
     },
     {
+      "id": "kr-feed-5b31f6e2c7f23c7b9062",
+      "title": "[정정보도] 등 관련",
+      "titleOriginal": "[정정보도] 등 관련",
+      "before": "아직 최초 보도를 대조하지 않았습니다.",
+      "after": "정정·해명 공지인지 원문에서 직접 확인해야 합니다.",
+      "summary": "국내 기사 제목에서 정정 공지로 보이는 항목을 자동 발견했습니다. 사실오류 여부, 정정 유형, 원보도 연결은 검토 전입니다.",
+      "category": "기타",
+      "country": "대한민국",
+      "publisher": "서울Pn",
+      "type": "정정 공지 후보 · 미검토",
+      "date": "2025-09-16",
+      "originalDate": "확인 전",
+      "icon": "📰",
+      "tone": "#eff4ea",
+      "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NRlJnZVN6YmZzMVlJVGwxNUxYb0dIT3IyX2lzckQ4VVoybWp4UjNPRnBXMXozaFZyWWVDdUpETWRwTDlCUGtmTWM1V3B1dkhrZVV0YWVnaTFVSWg2N0xvU3pCYXZIS0xVSEdJSXhB?oc=5",
+      "sourceLabel": "뉴스 검색 경유",
+      "originalUrl": null,
+      "confirmed": "자동 발견 · 원문 검토 전",
+      "reviewStatus": "unreviewed",
+      "discoverySource": "Google 뉴스 검색 RSS",
+      "events": [
+        {
+          "date": "2025-09-16",
+          "title": "정정 보도로 보이는 제목 발견",
+          "desc": "자동 수집된 링크입니다. 정정 사실과 최초 기사를 검증하기 전입니다.",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NRlJnZVN6YmZzMVlJVGwxNUxYb0dIT3IyX2lzckQ4VVoybWp4UjNPRnBXMXozaFZyWWVDdUpETWRwTDlCUGtmTWM1V3B1dkhrZVV0YWVnaTFVSWg2N0xvU3pCYXZIS0xVSEdJSXhB?oc=5",
+          "label": "원문으로 이동"
+        }
+      ],
+      "firstSeenAt": "2026-12-08T02:04:12+00:00"
+    },
+    {
       "id": "kr-feed-ca3d46f2cd6175b76623",
       "title": "[바로잡습니다] 이학재 인천공항 사장, 노조의 '전 정부인사 불이익' 주장 오히려 비판",
       "titleOriginal": "[바로잡습니다] 이학재 인천공항 사장, 노조의 '전 정부인사 불이익' 주장 오히려 비판",
@@ -5385,6 +5513,36 @@
           "desc": "자동 수집된 링크입니다. 정정 사실과 최초 기사를 검증하기 전입니다.",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52U19NRkh4RWlQZ2NhSVJTNnpjY1BOTV9JNXhxcU5Hal95ci1pTlN3WFRHZkZ6bGRvODF6d1JGdlliZEJ1dmZjRG0xSWN2eVg0NXU2Mnk0cENMemU4blFoMVpVNDVfY3PSAWtBVV95cUxOSmV2a1pRQmFEdmZfWkRScjFrZlc2ZzlmUGNZYjRCbG1KT3FoY01rTDFUNjRMZFRvVzJBTkk0R1RaOUtrOHBYSTFLYmtNTXYwZ3prY296XzZwN3VnN3FoaUFPRFdDSms3MW00WQ?oc=5",
           "label": "원문으로 이동"
+        }
+      ]
+    },
+    {
+      "id": "rss-news-2026-dec-07-corrections-and-clarifications",
+      "title": "새로운 정정·해명 공지 · 2026-12-07",
+      "before": "자동 수집된 공지입니다. 원보도를 확인하지 않았습니다.",
+      "after": "정정문의 세부 내용을 공식 원문에서 확인하세요.",
+      "summary": "공식 정정·해명 공지를 수집했습니다. 세부 사실관계는 아직 검증되지 않았습니다.",
+      "category": "기타",
+      "country": "영국",
+      "publisher": "The Guardian",
+      "type": "정정 공지 · 미검토",
+      "date": "2026-12-07",
+      "originalDate": "확인 전",
+      "icon": "🗞️",
+      "tone": "#f0f0e9",
+      "titleOriginal": "Corrections and clarifications",
+      "source": "https://www.theguardian.com/news/2026/dec/07/corrections-and-clarifications",
+      "sourceLabel": "정정 공지 원문",
+      "originalUrl": null,
+      "confirmed": "정정란 공지 게재(세부 내용 미검토)",
+      "reviewStatus": "unreviewed",
+      "events": [
+        {
+          "date": "2026-12-07",
+          "title": "정정·해명 공지 등록",
+          "desc": "RSS로 발견한 공지입니다. 최초 기사와의 대조는 진행되지 않았습니다.",
+          "url": "https://www.theguardian.com/news/2026/dec/07/corrections-and-clarifications",
+          "label": "공식 공지 보기"
         }
       ]
     },
@@ -6842,16 +7000,19 @@
     }
   ],
   "korean_sync": {
-    "added_to_archive": 1,
+    "added_to_archive": 4,
     "last_added_ids": [
-      "kr-feed-07bf69c6fea40c08da3a"
+      "kr-feed-5ddc01f09dd58d3d9b30",
+      "kr-feed-b495f2a3fceb6abb4928",
+      "kr-feed-813115e3d317e69641e1",
+      "kr-feed-5b31f6e2c7f23c7b9062"
     ],
-    "last_new_at": "2026-12-07T08:19:02+00:00",
-    "checked_at": "2026-12-07T08:19:02+00:00",
+    "last_new_at": "2026-12-08T02:04:12+00:00",
+    "checked_at": "2026-12-08T02:04:12+00:00",
     "feeds_checked": 24,
     "feeds_reachable": 24,
     "discovered_new": 47,
-    "total_korean_unreviewed": 113,
+    "total_korean_unreviewed": 117,
     "errors": []
   },
   "korean_backfill_completed_at": "2026-11-02T00:18:27+00:00",
