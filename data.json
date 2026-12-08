@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T02:04:12+00:00",
+  "updated_at": "2026-12-08T18:33:08+00:00",
   "sync_status": "ok",
   "source_name": "The Guardian corrections RSS + 국내 언론사 정정보도 수집",
   "feed_url": "https://www.theguardian.com/theguardian/series/corrections-and-clarifications/rss",
@@ -1872,6 +1872,38 @@
         }
       ],
       "firstSeenAt": "2026-12-08T02:04:12+00:00"
+    },
+    {
+      "id": "kr-feed-4ff77bf2e6bc66e1d93a",
+      "title": "[정정보도] ‘블랙핑크, 데뷔 10년 만에 단체 활동 종료’ 보도 관련",
+      "titleOriginal": "[정정보도] ‘블랙핑크, 데뷔 10년 만에 단체 활동 종료’ 보도 관련",
+      "before": "아직 최초 보도를 대조하지 않았습니다.",
+      "after": "정정·해명 공지인지 원문에서 직접 확인해야 합니다.",
+      "summary": "국내 기사 제목에서 정정 공지로 보이는 항목을 자동 발견했습니다. 사실오류 여부, 정정 유형, 원보도 연결은 검토 전입니다.",
+      "category": "기타",
+      "country": "대한민국",
+      "publisher": "이뉴스투데이",
+      "type": "정정 공지 후보 · 미검토",
+      "date": "2026-12-08",
+      "originalDate": "확인 전",
+      "icon": "📰",
+      "tone": "#eff4ea",
+      "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52LWI3a2JXWmpjd3ZiQmtyZXAxVllER3pMTjYtR0s5N0FkbXBGUEdjUEtIRFhBZklYdmZPQWRkQ3hWQzB1QzhRUGtfT0JtUzdXUEF1QlhSMXpTMkFad3NYZ2ZjUjc3ZXZOSW8tWU51OTbSAXRBVV95cUxPY0o2TXl0SmdZejRzaDVieEVkZDFYYlpmOXZVMnN4S3EzNGtsNjBxaEFoNlhBTmFBcnQ0TDRHTzdkb2hNNkRYMGRlOWpQMHE3TV9SUFIzZXR6RmRxOXQwc0VsOFdJa2NrclU4X3EyNVFLRWZTbw?oc=5",
+      "sourceLabel": "뉴스 검색 경유",
+      "originalUrl": null,
+      "confirmed": "자동 발견 · 원문 검토 전",
+      "reviewStatus": "unreviewed",
+      "discoverySource": "Google 뉴스 검색 RSS",
+      "events": [
+        {
+          "date": "2026-12-08",
+          "title": "정정 보도로 보이는 제목 발견",
+          "desc": "자동 수집된 링크입니다. 정정 사실과 최초 기사를 검증하기 전입니다.",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52LWI3a2JXWmpjd3ZiQmtyZXAxVllER3pMTjYtR0s5N0FkbXBGUEdjUEtIRFhBZklYdmZPQWRkQ3hWQzB1QzhRUGtfT0JtUzdXUEF1QlhSMXpTMkFad3NYZ2ZjUjc3ZXZOSW8tWU51OTbSAXRBVV95cUxPY0o2TXl0SmdZejRzaDVieEVkZDFYYlpmOXZVMnN4S3EzNGtsNjBxaEFoNlhBTmFBcnQ0TDRHTzdkb2hNNkRYMGRlOWpQMHE3TV9SUFIzZXR6RmRxOXQwc0VsOFdJa2NrclU4X3EyNVFLRWZTbw?oc=5",
+          "label": "원문으로 이동"
+        }
+      ],
+      "firstSeenAt": "2026-12-08T18:33:08+00:00"
     },
     {
       "id": "kr-feed-b495f2a3fceb6abb4928",
@@ -4767,6 +4799,38 @@
       ]
     },
     {
+      "id": "kr-feed-9fbe90191dea093866d3",
+      "title": "[바로잡습니다] 'DXVX 상폐 위기…임종윤, 한미사이언스 주담대로 급한불 끈다' 기사 관련",
+      "titleOriginal": "[바로잡습니다] 'DXVX 상폐 위기…임종윤, 한미사이언스 주담대로 급한불 끈다' 기사 관련",
+      "before": "아직 최초 보도를 대조하지 않았습니다.",
+      "after": "정정·해명 공지인지 원문에서 직접 확인해야 합니다.",
+      "summary": "국내 기사 제목에서 정정 공지로 보이는 항목을 자동 발견했습니다. 사실오류 여부, 정정 유형, 원보도 연결은 검토 전입니다.",
+      "category": "기타",
+      "country": "대한민국",
+      "publisher": "블로터",
+      "type": "정정 공지 후보 · 미검토",
+      "date": "2026-01-06",
+      "originalDate": "확인 전",
+      "icon": "📰",
+      "tone": "#eff4ea",
+      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Pam5wYmhNRnRmcVFVdTZPMEUzYU5vYXFYQ29hZUlycWQ0QmpXQXVIOGdNVmFRNFBKTHBqc0JKb3FJdGFjakZqMVdZdHgzZnlac3lRem9GVWpfMEJncFVHQlA2dFZxM0My0gFsQVVfeXFMTWIwY0ZCZ2VLYmJqSmtiaFEycGUwWUkzSmlUbmJKb1ZyXzFKZkdGbWNUa01HQnBrUEwtZFJHMmp3bTEzdmUxeXc3Q3FiZXNnbmtfVlhWaTZELWxkbElXc2tLQnhETTR6NTE1Mmh3?oc=5",
+      "sourceLabel": "뉴스 검색 경유",
+      "originalUrl": null,
+      "confirmed": "자동 발견 · 원문 검토 전",
+      "reviewStatus": "unreviewed",
+      "discoverySource": "Google 뉴스 검색 RSS",
+      "events": [
+        {
+          "date": "2026-01-06",
+          "title": "정정 보도로 보이는 제목 발견",
+          "desc": "자동 수집된 링크입니다. 정정 사실과 최초 기사를 검증하기 전입니다.",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Pam5wYmhNRnRmcVFVdTZPMEUzYU5vYXFYQ29hZUlycWQ0QmpXQXVIOGdNVmFRNFBKTHBqc0JKb3FJdGFjakZqMVdZdHgzZnlac3lRem9GVWpfMEJncFVHQlA2dFZxM0My0gFsQVVfeXFMTWIwY0ZCZ2VLYmJqSmtiaFEycGUwWUkzSmlUbmJKb1ZyXzFKZkdGbWNUa01HQnBrUEwtZFJHMmp3bTEzdmUxeXc3Q3FiZXNnbmtfVlhWaTZELWxkbElXc2tLQnhETTR6NTE1Mmh3?oc=5",
+          "label": "원문으로 이동"
+        }
+      ],
+      "firstSeenAt": "2026-12-08T18:33:08+00:00"
+    },
+    {
       "id": "kr-feed-7615ae2b311674062c1d",
       "title": "[정정보도] 박종효 남동구청장 \"부적절한 발언\" 보도는 사실이 아닌 것으로 밝혀져",
       "titleOriginal": "[정정보도] 박종효 남동구청장 \"부적절한 발언\" 보도는 사실이 아닌 것으로 밝혀져",
@@ -7000,19 +7064,17 @@
     }
   ],
   "korean_sync": {
-    "added_to_archive": 4,
+    "added_to_archive": 2,
     "last_added_ids": [
-      "kr-feed-5ddc01f09dd58d3d9b30",
-      "kr-feed-b495f2a3fceb6abb4928",
-      "kr-feed-813115e3d317e69641e1",
-      "kr-feed-5b31f6e2c7f23c7b9062"
+      "kr-feed-4ff77bf2e6bc66e1d93a",
+      "kr-feed-9fbe90191dea093866d3"
     ],
-    "last_new_at": "2026-12-08T02:04:12+00:00",
-    "checked_at": "2026-12-08T02:04:12+00:00",
+    "last_new_at": "2026-12-08T18:33:08+00:00",
+    "checked_at": "2026-12-08T18:33:08+00:00",
     "feeds_checked": 24,
     "feeds_reachable": 24,
-    "discovered_new": 47,
-    "total_korean_unreviewed": 117,
+    "discovered_new": 48,
+    "total_korean_unreviewed": 119,
     "errors": []
   },
   "korean_backfill_completed_at": "2026-11-02T00:18:27+00:00",
