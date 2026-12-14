@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T21:42:28+00:00",
+  "updated_at": "2026-12-14T14:12:59+00:00",
   "sync_status": "ok",
   "source_name": "The Guardian corrections RSS + 국내 언론사 정정보도 수집",
   "feed_url": "https://www.theguardian.com/theguardian/series/corrections-and-clarifications/rss",
@@ -1841,6 +1841,70 @@
     }
   ],
   "feed_items": [
+    {
+      "id": "kr-feed-9f6e74b685d49f6e5fae",
+      "title": "[바로잡습니다]",
+      "titleOriginal": "[바로잡습니다]",
+      "before": "아직 최초 보도를 대조하지 않았습니다.",
+      "after": "정정·해명 공지인지 원문에서 직접 확인해야 합니다.",
+      "summary": "국내 기사 제목에서 정정 공지로 보이는 항목을 자동 발견했습니다. 사실오류 여부, 정정 유형, 원보도 연결은 검토 전입니다.",
+      "category": "기타",
+      "country": "대한민국",
+      "publisher": "남도일보",
+      "type": "정정 공지 후보 · 미검토",
+      "date": "2026-12-14",
+      "originalDate": "확인 전",
+      "icon": "📰",
+      "tone": "#eff4ea",
+      "source": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZNkp0Qzg5dUhYVzBablFCUkFCcEU2LUJDNElXQUNKSkJLS1E3dWZrN1pjYlUzNTQwcXJOajRneUhuY2tvUFJTUTc5YU8zLVdOUWw3a3RNX0NTeXFyZjZtandqWGtndzJmRmZzeNIBcEFVX3lxTE1vZTRzMm1aMlc0dGdtbmhoUVY2ZDFRemFUZkh6U2VjMXdmSVl6dkpxWFRHWkZObzJpeGpBY2lySFdXaVZ1ckUtTWIxR1MxZVFlTVhSd2pZUWp1WGNEdDVaZ0VMOEFPekxZaTNiWC15VHg?oc=5",
+      "sourceLabel": "뉴스 검색 경유",
+      "originalUrl": null,
+      "confirmed": "자동 발견 · 원문 검토 전",
+      "reviewStatus": "unreviewed",
+      "discoverySource": "Google 뉴스 검색 RSS",
+      "events": [
+        {
+          "date": "2026-12-14",
+          "title": "정정 보도로 보이는 제목 발견",
+          "desc": "자동 수집된 링크입니다. 정정 사실과 최초 기사를 검증하기 전입니다.",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZNkp0Qzg5dUhYVzBablFCUkFCcEU2LUJDNElXQUNKSkJLS1E3dWZrN1pjYlUzNTQwcXJOajRneUhuY2tvUFJTUTc5YU8zLVdOUWw3a3RNX0NTeXFyZjZtandqWGtndzJmRmZzeNIBcEFVX3lxTE1vZTRzMm1aMlc0dGdtbmhoUVY2ZDFRemFUZkh6U2VjMXdmSVl6dkpxWFRHWkZObzJpeGpBY2lySFdXaVZ1ckUtTWIxR1MxZVFlTVhSd2pZUWp1WGNEdDVaZ0VMOEFPekxZaTNiWC15VHg?oc=5",
+          "label": "원문으로 이동"
+        }
+      ],
+      "firstSeenAt": "2026-12-14T14:12:59+00:00"
+    },
+    {
+      "id": "kr-feed-9a03b979d0680fb46353",
+      "title": "[정정보도] 우리은행장 연임 절차 논란",
+      "titleOriginal": "[정정보도] 우리은행장 연임 절차 논란",
+      "before": "아직 최초 보도를 대조하지 않았습니다.",
+      "after": "정정·해명 공지인지 원문에서 직접 확인해야 합니다.",
+      "summary": "국내 기사 제목에서 정정 공지로 보이는 항목을 자동 발견했습니다. 사실오류 여부, 정정 유형, 원보도 연결은 검토 전입니다.",
+      "category": "기타",
+      "country": "대한민국",
+      "publisher": "DFT 대한금융신문",
+      "type": "정정 공지 후보 · 미검토",
+      "date": "2026-12-14",
+      "originalDate": "확인 전",
+      "icon": "📰",
+      "tone": "#eff4ea",
+      "source": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZX2k4VEhtVW9fekUxenJIMVdJRWh3SlFwc1ZOU3k1RmdCTVNVQzllbllhdjZjOUw5N29sMVp1RWxmWDJtMjdlVzVwLXBRYnFzbHRPNzBSUl9aMTljQzM3dkY5WG1qLWRLVzZoSNIBcEFVX3lxTE5Tb003eHVxUV9PMDNKdWZkajMtMlhYdDFSYURubG9nVFJfelltYVM0OFh6NHNGcjVMNlhleFZlRmdsQ3hSSEd6QUwzNjVxNFdhclM5MGRscEtrZWRNdWZScGNpM2lUaG1lUHl0MFhlMG4?oc=5",
+      "sourceLabel": "뉴스 검색 경유",
+      "originalUrl": null,
+      "confirmed": "자동 발견 · 원문 검토 전",
+      "reviewStatus": "unreviewed",
+      "discoverySource": "Google 뉴스 검색 RSS",
+      "events": [
+        {
+          "date": "2026-12-14",
+          "title": "정정 보도로 보이는 제목 발견",
+          "desc": "자동 수집된 링크입니다. 정정 사실과 최초 기사를 검증하기 전입니다.",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZX2k4VEhtVW9fekUxenJIMVdJRWh3SlFwc1ZOU3k1RmdCTVNVQzllbllhdjZjOUw5N29sMVp1RWxmWDJtMjdlVzVwLXBRYnFzbHRPNzBSUl9aMTljQzM3dkY5WG1qLWRLVzZoSNIBcEFVX3lxTE5Tb003eHVxUV9PMDNKdWZkajMtMlhYdDFSYURubG9nVFJfelltYVM0OFh6NHNGcjVMNlhleFZlRmdsQ3hSSEd6QUwzNjVxNFdhclM5MGRscEtrZWRNdWZScGNpM2lUaG1lUHl0MFhlMG4?oc=5",
+          "label": "원문으로 이동"
+        }
+      ],
+      "firstSeenAt": "2026-12-14T14:12:59+00:00"
+    },
     {
       "id": "kr-feed-b35dabc511a6a0783179",
       "title": "[정정보도] 그래프 오류 확인에 따른 정정 관련",
@@ -7374,16 +7438,17 @@
     }
   ],
   "korean_sync": {
-    "added_to_archive": 1,
+    "added_to_archive": 2,
     "last_added_ids": [
-      "kr-feed-b35dabc511a6a0783179"
+      "kr-feed-9f6e74b685d49f6e5fae",
+      "kr-feed-9a03b979d0680fb46353"
     ],
-    "last_new_at": "2026-12-13T21:42:28+00:00",
-    "checked_at": "2026-12-13T21:42:28+00:00",
+    "last_new_at": "2026-12-14T14:12:59+00:00",
+    "checked_at": "2026-12-14T14:12:59+00:00",
     "feeds_checked": 24,
     "feeds_reachable": 24,
     "discovered_new": 42,
-    "total_korean_unreviewed": 124,
+    "total_korean_unreviewed": 126,
     "errors": []
   },
   "korean_backfill_completed_at": "2026-11-02T00:18:27+00:00",
