@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T05:55:59+00:00",
+  "updated_at": "2026-12-17T22:08:44+00:00",
   "sync_status": "ok",
   "source_name": "The Guardian corrections RSS + 국내 언론사 정정보도 수집",
   "feed_url": "https://www.theguardian.com/theguardian/series/corrections-and-clarifications/rss",
@@ -1841,6 +1841,70 @@
     }
   ],
   "feed_items": [
+    {
+      "id": "kr-feed-9afad7c1ea37543fd72f",
+      "title": "[정정보도] 한준호 의원실 보좌진의 후원금 액수 관련 보도를 바로잡습니다",
+      "titleOriginal": "[정정보도] 한준호 의원실 보좌진의 후원금 액수 관련 보도를 바로잡습니다",
+      "before": "아직 최초 보도를 대조하지 않았습니다.",
+      "after": "정정·해명 공지인지 원문에서 직접 확인해야 합니다.",
+      "summary": "국내 기사 제목에서 정정 공지로 보이는 항목을 자동 발견했습니다. 사실오류 여부, 정정 유형, 원보도 연결은 검토 전입니다.",
+      "category": "기타",
+      "country": "대한민국",
+      "publisher": "위키트리",
+      "type": "정정 공지 후보 · 미검토",
+      "date": "2026-12-17",
+      "originalDate": "확인 전",
+      "icon": "📰",
+      "tone": "#eff4ea",
+      "source": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kWGZkQVBQN3hYVnlHekxRZXExbXpBTk55Z3F2N21mYmNlOG90Z0ZHbHVwclVpejdaY2cwMEdESEtkajdPTkhjM2dNM0Q3ZWxKR3RaU2d3?oc=5",
+      "sourceLabel": "뉴스 검색 경유",
+      "originalUrl": null,
+      "confirmed": "자동 발견 · 원문 검토 전",
+      "reviewStatus": "unreviewed",
+      "discoverySource": "Google 뉴스 검색 RSS",
+      "events": [
+        {
+          "date": "2026-12-17",
+          "title": "정정 보도로 보이는 제목 발견",
+          "desc": "자동 수집된 링크입니다. 정정 사실과 최초 기사를 검증하기 전입니다.",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kWGZkQVBQN3hYVnlHekxRZXExbXpBTk55Z3F2N21mYmNlOG90Z0ZHbHVwclVpejdaY2cwMEdESEtkajdPTkhjM2dNM0Q3ZWxKR3RaU2d3?oc=5",
+          "label": "원문으로 이동"
+        }
+      ],
+      "firstSeenAt": "2026-12-17T22:08:44+00:00"
+    },
+    {
+      "id": "kr-feed-54f8ce105caf10d988d6",
+      "title": "[바로잡습니다] 12월 7일 자 A2면 '[알립니다] 조선일보 독자들에게 '박정희 사진집' 드립니다' 사고에서 외",
+      "titleOriginal": "[바로잡습니다] 12월 7일 자 A2면 '[알립니다] 조선일보 독자들에게 '박정희 사진집' 드립니다' 사고에서 외",
+      "before": "아직 최초 보도를 대조하지 않았습니다.",
+      "after": "정정·해명 공지인지 원문에서 직접 확인해야 합니다.",
+      "summary": "국내 기사 제목에서 정정 공지로 보이는 항목을 자동 발견했습니다. 사실오류 여부, 정정 유형, 원보도 연결은 검토 전입니다.",
+      "category": "기타",
+      "country": "대한민국",
+      "publisher": "조선일보",
+      "type": "정정 공지 후보 · 미검토",
+      "date": "2026-12-17",
+      "originalDate": "확인 전",
+      "icon": "📰",
+      "tone": "#eff4ea",
+      "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTGFINWtsWl9VOTdxdHIxSWZTcVNiOE9CYldJNGx5SGdCaXIxVElJMlowODVJSjZrMXFlUVNFVFl1Y0xUSm5jV1FwaGlUOVg5NzY1T0liYURSTkVmMzVUaklHc1dqM3dfdUlPYmR4VllDeUwya3hyRlJ5ek14T01kaXlWaG1nMEpBVEE?oc=5",
+      "sourceLabel": "뉴스 검색 경유",
+      "originalUrl": null,
+      "confirmed": "자동 발견 · 원문 검토 전",
+      "reviewStatus": "unreviewed",
+      "discoverySource": "Google 뉴스 검색 RSS",
+      "events": [
+        {
+          "date": "2026-12-17",
+          "title": "정정 보도로 보이는 제목 발견",
+          "desc": "자동 수집된 링크입니다. 정정 사실과 최초 기사를 검증하기 전입니다.",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTGFINWtsWl9VOTdxdHIxSWZTcVNiOE9CYldJNGx5SGdCaXIxVElJMlowODVJSjZrMXFlUVNFVFl1Y0xUSm5jV1FwaGlUOVg5NzY1T0liYURSTkVmMzVUaklHc1dqM3dfdUlPYmR4VllDeUwya3hyRlJ5ek14T01kaXlWaG1nMEpBVEE?oc=5",
+          "label": "원문으로 이동"
+        }
+      ],
+      "firstSeenAt": "2026-12-17T22:08:44+00:00"
+    },
     {
       "id": "kr-feed-f368b1266ad4b79373ca",
       "title": "[정정보도] 그래프 오류 확인에 따른 정정 관련",
@@ -5901,6 +5965,36 @@
       ]
     },
     {
+      "id": "rss-news-2026-dec-17-corrections-and-clarifications",
+      "title": "새로운 정정·해명 공지 · 2026-12-17",
+      "before": "자동 수집된 공지입니다. 원보도를 확인하지 않았습니다.",
+      "after": "정정문의 세부 내용을 공식 원문에서 확인하세요.",
+      "summary": "공식 정정·해명 공지를 수집했습니다. 세부 사실관계는 아직 검증되지 않았습니다.",
+      "category": "기타",
+      "country": "영국",
+      "publisher": "The Guardian",
+      "type": "정정 공지 · 미검토",
+      "date": "2026-12-17",
+      "originalDate": "확인 전",
+      "icon": "🗞️",
+      "tone": "#f0f0e9",
+      "titleOriginal": "Corrections and clarifications",
+      "source": "https://www.theguardian.com/news/2026/dec/17/corrections-and-clarifications",
+      "sourceLabel": "정정 공지 원문",
+      "originalUrl": null,
+      "confirmed": "정정란 공지 게재(세부 내용 미검토)",
+      "reviewStatus": "unreviewed",
+      "events": [
+        {
+          "date": "2026-12-17",
+          "title": "정정·해명 공지 등록",
+          "desc": "RSS로 발견한 공지입니다. 최초 기사와의 대조는 진행되지 않았습니다.",
+          "url": "https://www.theguardian.com/news/2026/dec/17/corrections-and-clarifications",
+          "label": "공식 공지 보기"
+        }
+      ]
+    },
+    {
       "id": "rss-news-2026-dec-16-corrections-and-clarifications",
       "title": "새로운 정정·해명 공지 · 2026-12-16",
       "before": "자동 수집된 공지입니다. 원보도를 확인하지 않았습니다.",
@@ -7624,19 +7718,18 @@
     }
   ],
   "korean_sync": {
-    "added_to_archive": 1,
+    "added_to_archive": 2,
     "last_added_ids": [
-      "kr-feed-f368b1266ad4b79373ca"
+      "kr-feed-9afad7c1ea37543fd72f",
+      "kr-feed-54f8ce105caf10d988d6"
     ],
-    "last_new_at": "2026-12-17T05:55:59+00:00",
-    "checked_at": "2026-12-17T05:55:59+00:00",
+    "last_new_at": "2026-12-17T22:08:44+00:00",
+    "checked_at": "2026-12-17T22:08:44+00:00",
     "feeds_checked": 24,
-    "feeds_reachable": 23,
+    "feeds_reachable": 24,
     "discovered_new": 47,
-    "total_korean_unreviewed": 129,
-    "errors": [
-      "검색 intitle:정정합니다 when:2y: HTTPError: HTTP Error 429: Too Many Requests"
-    ]
+    "total_korean_unreviewed": 131,
+    "errors": []
   },
   "korean_backfill_completed_at": "2026-11-02T00:18:27+00:00",
   "korean_2026_monthly_backfill": "2026-11-02T00:23:38+00:00"
