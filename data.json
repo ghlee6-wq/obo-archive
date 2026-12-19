@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T17:11:14+00:00",
+  "updated_at": "2026-12-19T21:22:34+00:00",
   "sync_status": "ok",
   "source_name": "The Guardian corrections RSS + 국내 언론사 정정보도 수집",
   "feed_url": "https://www.theguardian.com/theguardian/series/corrections-and-clarifications/rss",
@@ -1904,6 +1904,38 @@
         }
       ],
       "firstSeenAt": "2026-12-19T05:17:03+00:00"
+    },
+    {
+      "id": "kr-feed-8e6eff8c0bf1a46216d7",
+      "title": "[정정보도]민청학련동지회, 반세기 만에 ‘제3회 김대중평화상’ 수상…상금 전액 국가폭력 치유 기부",
+      "titleOriginal": "[정정보도]민청학련동지회, 반세기 만에 ‘제3회 김대중평화상’ 수상…상금 전액 국가폭력 치유 기부",
+      "before": "아직 최초 보도를 대조하지 않았습니다.",
+      "after": "정정·해명 공지인지 원문에서 직접 확인해야 합니다.",
+      "summary": "국내 기사 제목에서 정정 공지로 보이는 항목을 자동 발견했습니다. 사실오류 여부, 정정 유형, 원보도 연결은 검토 전입니다.",
+      "category": "기타",
+      "country": "대한민국",
+      "publisher": "오아시스뉴스",
+      "type": "정정 공지 후보 · 미검토",
+      "date": "2026-12-17",
+      "originalDate": "확인 전",
+      "icon": "📰",
+      "tone": "#eff4ea",
+      "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zLXRGNkVhdWtzQ0FDMXFEb0g5TmQ3RHVQbmZTdDJRR3FNMVJHTDd6ZzZ0RWl6MXk0ZV91cmpOQlRwaFVGbjRkRi1pVzlrblhrSncyRTV0UXRWZUR6SklfT05fdEoya2lCc09XTG1NdVDSAXRBVV95cUxNaGRLQTNTVjNhUEdyM0JrcWZsUWIzUTJKX0JkVzFtZExJUXp0ZlBIU1FZX1BUeTVuTnYyVTNkLXozaC1fOUR1R3BjUVRpbkdPU0xRN2oxUUU1bk41TEFUclhJa0x3eEVCNzNHREszV0l6VWpfTw?oc=5",
+      "sourceLabel": "뉴스 검색 경유",
+      "originalUrl": null,
+      "confirmed": "자동 발견 · 원문 검토 전",
+      "reviewStatus": "unreviewed",
+      "discoverySource": "Google 뉴스 검색 RSS",
+      "events": [
+        {
+          "date": "2026-12-17",
+          "title": "정정 보도로 보이는 제목 발견",
+          "desc": "자동 수집된 링크입니다. 정정 사실과 최초 기사를 검증하기 전입니다.",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zLXRGNkVhdWtzQ0FDMXFEb0g5TmQ3RHVQbmZTdDJRR3FNMVJHTDd6ZzZ0RWl6MXk0ZV91cmpOQlRwaFVGbjRkRi1pVzlrblhrSncyRTV0UXRWZUR6SklfT05fdEoya2lCc09XTG1NdVDSAXRBVV95cUxNaGRLQTNTVjNhUEdyM0JrcWZsUWIzUTJKX0JkVzFtZExJUXp0ZlBIU1FZX1BUeTVuTnYyVTNkLXozaC1fOUR1R3BjUVRpbkdPU0xRN2oxUUU1bk41TEFUclhJa0x3eEVCNzNHREszV0l6VWpfTw?oc=5",
+          "label": "원문으로 이동"
+        }
+      ],
+      "firstSeenAt": "2026-12-19T21:22:34+00:00"
     },
     {
       "id": "kr-feed-54f8ce105caf10d988d6",
@@ -5310,6 +5342,38 @@
       ]
     },
     {
+      "id": "kr-feed-64013c0670087293dbe2",
+      "title": "[바로잡습니다] 12월 22일 자 A14면 ‘생방송 기자회견? 푸틴 치적·인간미 부각 쇼’ 기사 중 외",
+      "titleOriginal": "[바로잡습니다] 12월 22일 자 A14면 ‘생방송 기자회견? 푸틴 치적·인간미 부각 쇼’ 기사 중 외",
+      "before": "아직 최초 보도를 대조하지 않았습니다.",
+      "after": "정정·해명 공지인지 원문에서 직접 확인해야 합니다.",
+      "summary": "국내 기사 제목에서 정정 공지로 보이는 항목을 자동 발견했습니다. 사실오류 여부, 정정 유형, 원보도 연결은 검토 전입니다.",
+      "category": "기타",
+      "country": "대한민국",
+      "publisher": "조선일보",
+      "type": "정정 공지 후보 · 미검토",
+      "date": "2025-12-29",
+      "originalDate": "확인 전",
+      "icon": "📰",
+      "tone": "#eff4ea",
+      "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZjhlUzh4V05ERnBrQ1I4cFZ6UzRiN0FLejNYell5S1VLczd5aEcxVWZaZ09Fb1VmWmRFeEN2dG1oTVhfaTFoeUVZRlZxbnh0RUpHbmRLZldZYXhVZ00zQnY4dVdYcWRUWGxDZzY0WlgwVTZhcUhBSmw1VHllT3RwQnF5WVJmX3Y2bHhyR19jaTlsNktUZDdST2Y1RnNCQQ?oc=5",
+      "sourceLabel": "뉴스 검색 경유",
+      "originalUrl": null,
+      "confirmed": "자동 발견 · 원문 검토 전",
+      "reviewStatus": "unreviewed",
+      "discoverySource": "Google 뉴스 검색 RSS",
+      "events": [
+        {
+          "date": "2025-12-29",
+          "title": "정정 보도로 보이는 제목 발견",
+          "desc": "자동 수집된 링크입니다. 정정 사실과 최초 기사를 검증하기 전입니다.",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZjhlUzh4V05ERnBrQ1I4cFZ6UzRiN0FLejNYell5S1VLczd5aEcxVWZaZ09Fb1VmWmRFeEN2dG1oTVhfaTFoeUVZRlZxbnh0RUpHbmRLZldZYXhVZ00zQnY4dVdYcWRUWGxDZzY0WlgwVTZhcUhBSmw1VHllT3RwQnF5WVJmX3Y2bHhyR19jaTlsNktUZDdST2Y1RnNCQQ?oc=5",
+          "label": "원문으로 이동"
+        }
+      ],
+      "firstSeenAt": "2026-12-19T21:22:34+00:00"
+    },
+    {
       "id": "kr-feed-4ac57c6c5c922c67789f",
       "title": "[정정보도] 국립현대미술관, 신승호: 무한변주",
       "titleOriginal": "[정정보도] 국립현대미술관, 신승호: 무한변주",
@@ -7812,16 +7876,17 @@
     }
   ],
   "korean_sync": {
-    "added_to_archive": 1,
+    "added_to_archive": 2,
     "last_added_ids": [
-      "kr-feed-42e58736fa9e3f990640"
+      "kr-feed-8e6eff8c0bf1a46216d7",
+      "kr-feed-64013c0670087293dbe2"
     ],
-    "last_new_at": "2026-12-19T17:11:14+00:00",
-    "checked_at": "2026-12-19T17:11:14+00:00",
+    "last_new_at": "2026-12-19T21:22:34+00:00",
+    "checked_at": "2026-12-19T21:22:34+00:00",
     "feeds_checked": 24,
     "feeds_reachable": 24,
-    "discovered_new": 44,
-    "total_korean_unreviewed": 133,
+    "discovered_new": 46,
+    "total_korean_unreviewed": 135,
     "errors": []
   },
   "korean_backfill_completed_at": "2026-11-02T00:18:27+00:00",
