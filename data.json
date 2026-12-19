@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T05:17:03+00:00",
+  "updated_at": "2026-12-19T17:11:14+00:00",
   "sync_status": "ok",
   "source_name": "The Guardian corrections RSS + 국내 언론사 정정보도 수집",
   "feed_url": "https://www.theguardian.com/theguardian/series/corrections-and-clarifications/rss",
@@ -4807,6 +4807,38 @@
       "firstSeenAt": "2026-12-10T03:07:36+00:00"
     },
     {
+      "id": "kr-feed-42e58736fa9e3f990640",
+      "title": "[바로잡습니다] 4월 16일 자 A23면 '[뉴스 속의 한국사] 세자 아닌 왕비의 아들… '자가'라고 불렸어요' 기사 중",
+      "titleOriginal": "[바로잡습니다] 4월 16일 자 A23면 '[뉴스 속의 한국사] 세자 아닌 왕비의 아들… '자가'라고 불렸어요' 기사 중",
+      "before": "아직 최초 보도를 대조하지 않았습니다.",
+      "after": "정정·해명 공지인지 원문에서 직접 확인해야 합니다.",
+      "summary": "국내 기사 제목에서 정정 공지로 보이는 항목을 자동 발견했습니다. 사실오류 여부, 정정 유형, 원보도 연결은 검토 전입니다.",
+      "category": "기타",
+      "country": "대한민국",
+      "publisher": "조선일보",
+      "type": "정정 공지 후보 · 미검토",
+      "date": "2026-04-22",
+      "originalDate": "확인 전",
+      "icon": "📰",
+      "tone": "#eff4ea",
+      "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOHNQd04wanB1SGlJLUJWWXN1OGxkeDI5OG1BY2lmMXpXSkVTcVBIQ1pWTnVVSUNfemJmd1dST2J1OGJFcHpSZGdwYWNxaDY5MTEyU0prcnBBRFRDWUJMWWl2MEF4QkQ4MXljS0xPNVFRMHlkYnpKU3RiYWpCUi1IcU5MOTNPbDIzOV9EYk5yc1R0WEI4?oc=5",
+      "sourceLabel": "뉴스 검색 경유",
+      "originalUrl": null,
+      "confirmed": "자동 발견 · 원문 검토 전",
+      "reviewStatus": "unreviewed",
+      "discoverySource": "Google 뉴스 검색 RSS",
+      "events": [
+        {
+          "date": "2026-04-22",
+          "title": "정정 보도로 보이는 제목 발견",
+          "desc": "자동 수집된 링크입니다. 정정 사실과 최초 기사를 검증하기 전입니다.",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOHNQd04wanB1SGlJLUJWWXN1OGxkeDI5OG1BY2lmMXpXSkVTcVBIQ1pWTnVVSUNfemJmd1dST2J1OGJFcHpSZGdwYWNxaDY5MTEyU0prcnBBRFRDWUJMWWl2MEF4QkQ4MXljS0xPNVFRMHlkYnpKU3RiYWpCUi1IcU5MOTNPbDIzOV9EYk5yc1R0WEI4?oc=5",
+          "label": "원문으로 이동"
+        }
+      ],
+      "firstSeenAt": "2026-12-19T17:11:14+00:00"
+    },
+    {
       "id": "kr-feed-2410c0f2bfd14a5fb86f",
       "title": "[바로잡습니다] '동작구청장 경쟁 여론…민주당 류삼영·국힘 박일하 선두 [6·3 지방선거]' 관련",
       "titleOriginal": "[바로잡습니다] '동작구청장 경쟁 여론…민주당 류삼영·국힘 박일하 선두 [6·3 지방선거]' 관련",
@@ -7782,17 +7814,15 @@
   "korean_sync": {
     "added_to_archive": 1,
     "last_added_ids": [
-      "kr-feed-92aa038f9adcb8dc9a5e"
+      "kr-feed-42e58736fa9e3f990640"
     ],
-    "last_new_at": "2026-12-19T05:17:03+00:00",
-    "checked_at": "2026-12-19T05:17:03+00:00",
+    "last_new_at": "2026-12-19T17:11:14+00:00",
+    "checked_at": "2026-12-19T17:11:14+00:00",
     "feeds_checked": 24,
-    "feeds_reachable": 23,
-    "discovered_new": 45,
-    "total_korean_unreviewed": 132,
-    "errors": [
-      "프레시안: URLError: <urlopen error timed out>"
-    ]
+    "feeds_reachable": 24,
+    "discovered_new": 44,
+    "total_korean_unreviewed": 133,
+    "errors": []
   },
   "korean_backfill_completed_at": "2026-11-02T00:18:27+00:00",
   "korean_2026_monthly_backfill": "2026-11-02T00:23:38+00:00"
