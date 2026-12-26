@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T05:57:15+00:00",
+  "updated_at": "2026-12-26T13:10:34+00:00",
   "sync_status": "ok",
   "source_name": "The Guardian corrections RSS + 국내 언론사 정정보도 수집",
   "feed_url": "https://www.theguardian.com/theguardian/series/corrections-and-clarifications/rss",
@@ -5315,6 +5315,38 @@
       "firstSeenAt": "2026-11-18T13:29:03+00:00"
     },
     {
+      "id": "kr-feed-b2273410196169cdfced",
+      "title": "[바로잡습니다] 3월 7일 자 B11면 ‘김신회의 매사 심각할 필요는 없지’ 칼럼 본문 외",
+      "titleOriginal": "[바로잡습니다] 3월 7일 자 B11면 ‘김신회의 매사 심각할 필요는 없지’ 칼럼 본문 외",
+      "before": "아직 최초 보도를 대조하지 않았습니다.",
+      "after": "정정·해명 공지인지 원문에서 직접 확인해야 합니다.",
+      "summary": "국내 기사 제목에서 정정 공지로 보이는 항목을 자동 발견했습니다. 사실오류 여부, 정정 유형, 원보도 연결은 검토 전입니다.",
+      "category": "기타",
+      "country": "대한민국",
+      "publisher": "조선일보",
+      "type": "정정 공지 후보 · 미검토",
+      "date": "2026-03-10",
+      "originalDate": "확인 전",
+      "icon": "📰",
+      "tone": "#eff4ea",
+      "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeE1fanRnd2pYbGE1SHM2WkcwbjNFbGpSVlpqcVlpTEo4S0Vnb01EQTZ3MXlfdnpiV2c1enh6NWQzU3lCZXBCaG1ZWFNmMDU0VzRJTWh2Q3E3S2F4WHlUNWdXMklSTnlTeG9rWVRiMjdyR2hMcTBVWW9TRkdaUmxtaE9TdlNCdmlTaERVdXV3?oc=5",
+      "sourceLabel": "뉴스 검색 경유",
+      "originalUrl": null,
+      "confirmed": "자동 발견 · 원문 검토 전",
+      "reviewStatus": "unreviewed",
+      "discoverySource": "Google 뉴스 검색 RSS",
+      "events": [
+        {
+          "date": "2026-03-10",
+          "title": "정정 보도로 보이는 제목 발견",
+          "desc": "자동 수집된 링크입니다. 정정 사실과 최초 기사를 검증하기 전입니다.",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeE1fanRnd2pYbGE1SHM2WkcwbjNFbGpSVlpqcVlpTEo4S0Vnb01EQTZ3MXlfdnpiV2c1enh6NWQzU3lCZXBCaG1ZWFNmMDU0VzRJTWh2Q3E3S2F4WHlUNWdXMklSTnlTeG9rWVRiMjdyR2hMcTBVWW9TRkdaUmxtaE9TdlNCdmlTaERVdXV3?oc=5",
+          "label": "원문으로 이동"
+        }
+      ],
+      "firstSeenAt": "2026-12-26T13:10:34+00:00"
+    },
+    {
       "id": "kr-feed-904ce56c6dd30fccd1e9",
       "title": "[정정보도] [리콜] 현대자동차㈜_일렉시티·일렉시티 이층버스",
       "titleOriginal": "[정정보도] [리콜] 현대자동차㈜_일렉시티·일렉시티 이층버스",
@@ -5501,6 +5533,38 @@
         }
       ],
       "firstSeenAt": "2026-12-08T18:33:08+00:00"
+    },
+    {
+      "id": "kr-feed-22d2270cb9a3277db454",
+      "title": "[바로잡습니다] 지난달 29일 자 A20면 '14년 만에 천만영화 실종' 기사의 사진 설명에 나온 '올해 극장가에선 영화가...'에서 외",
+      "titleOriginal": "[바로잡습니다] 지난달 29일 자 A20면 '14년 만에 천만영화 실종' 기사의 사진 설명에 나온 '올해 극장가에선 영화가...'에서 외",
+      "before": "아직 최초 보도를 대조하지 않았습니다.",
+      "after": "정정·해명 공지인지 원문에서 직접 확인해야 합니다.",
+      "summary": "국내 기사 제목에서 정정 공지로 보이는 항목을 자동 발견했습니다. 사실오류 여부, 정정 유형, 원보도 연결은 검토 전입니다.",
+      "category": "기타",
+      "country": "대한민국",
+      "publisher": "조선일보",
+      "type": "정정 공지 후보 · 미검토",
+      "date": "2026-01-05",
+      "originalDate": "확인 전",
+      "icon": "📰",
+      "tone": "#eff4ea",
+      "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ3NDNXZnWlNIa3c5VjdDQTNWaTNZUEVBVWxlemZrNG85c2FaODk3QWVaeGZwQWREZDd1ZW5zNDVSZ24tR2FNeHdoSHktZTRCa3oyQmcwU01PTjJtLUZNbUhhZDVtYmJUcHYzQVZqZzNoMFhxLXZOZG4xc3d2TmF2SnlNM1FOVTdFWHZhVE56dnZJYVJW?oc=5",
+      "sourceLabel": "뉴스 검색 경유",
+      "originalUrl": null,
+      "confirmed": "자동 발견 · 원문 검토 전",
+      "reviewStatus": "unreviewed",
+      "discoverySource": "Google 뉴스 검색 RSS",
+      "events": [
+        {
+          "date": "2026-01-05",
+          "title": "정정 보도로 보이는 제목 발견",
+          "desc": "자동 수집된 링크입니다. 정정 사실과 최초 기사를 검증하기 전입니다.",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ3NDNXZnWlNIa3c5VjdDQTNWaTNZUEVBVWxlemZrNG85c2FaODk3QWVaeGZwQWREZDd1ZW5zNDVSZ24tR2FNeHdoSHktZTRCa3oyQmcwU01PTjJtLUZNbUhhZDVtYmJUcHYzQVZqZzNoMFhxLXZOZG4xc3d2TmF2SnlNM1FOVTdFWHZhVE56dnZJYVJW?oc=5",
+          "label": "원문으로 이동"
+        }
+      ],
+      "firstSeenAt": "2026-12-26T13:10:34+00:00"
     },
     {
       "id": "kr-feed-7615ae2b311674062c1d",
@@ -8220,16 +8284,17 @@
     }
   ],
   "korean_sync": {
-    "added_to_archive": 1,
+    "added_to_archive": 2,
     "last_added_ids": [
-      "kr-feed-acf1d1361e617d9d668d"
+      "kr-feed-b2273410196169cdfced",
+      "kr-feed-22d2270cb9a3277db454"
     ],
-    "last_new_at": "2026-12-26T05:57:15+00:00",
-    "checked_at": "2026-12-26T05:57:15+00:00",
+    "last_new_at": "2026-12-26T13:10:34+00:00",
+    "checked_at": "2026-12-26T13:10:34+00:00",
     "feeds_checked": 24,
     "feeds_reachable": 24,
     "discovered_new": 52,
-    "total_korean_unreviewed": 142,
+    "total_korean_unreviewed": 144,
     "errors": []
   },
   "korean_backfill_completed_at": "2026-11-02T00:18:27+00:00",
